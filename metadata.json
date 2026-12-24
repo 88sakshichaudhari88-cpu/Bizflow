@@ -1,0 +1,6 @@
+{
+  "name": "BizFlow",
+  "description": "Mobile-first PWA for local businesses, clinics, salons, and freelancers to manage bookings, UPI billing, WhatsApp reminders, and AI-drafted customer messages offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
